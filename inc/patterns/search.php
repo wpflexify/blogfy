@@ -10,7 +10,7 @@ return array(
 <main class="wp-block-group has-blogfy-dark-primary-background-color has-background" style="border-top-color:var(--wp--preset--color--background-alt);border-top-style:none;border-top-width:0px;border-right-style:none;border-right-width:0px;border-bottom-color:var(--wp--preset--color--background-alt);border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px"><!-- wp:group {"style":{"spacing":{"padding":{"left":"var:preset|spacing|40","right":"var:preset|spacing|40","top":"70px","bottom":"70px"}}},"layout":{"type":"constrained","contentSize":""}} -->
 <div class="wp-block-group" style="padding-top:70px;padding-right:var(--wp--preset--spacing--40);padding-bottom:70px;padding-left:var(--wp--preset--spacing--40)"><!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"30px","left":"30px"}},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"textColor":"blogfy-text"} -->
 <div class="wp-block-columns has-blogfy-text-color has-text-color has-link-color"><!-- wp:column {"width":"70%","style":{"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"textColor":"blogfy-text"} -->
-<div class="wp-block-column has-blogfy-text-color has-text-color has-link-color" style="flex-basis:70%"><!-- wp:query {"queryId":33,"query":{"perPage":10,"pages":"","offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"className":"blogfy-list-post"} -->
+<div class="wp-block-column has-blogfy-text-color has-text-color has-link-color" style="flex-basis:70%"><!-- wp:query {"queryId":33,"query":{"perPage":10,"pages":"","offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"className":"blogfy-list-post"} -->
 <div class="wp-block-query blogfy-list-post"><!-- wp:post-template {"style":{"spacing":{"blockGap":"24px"}},"layout":{"type":"grid","columnCount":2}} -->
 <!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"30px"},"margin":{"top":"0","bottom":"0"},"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}},"border":{"bottom":{"width":"0px","style":"none"},"radius":"0px","top":[],"right":[],"left":[]}}} -->
 <div class="wp-block-columns are-vertically-aligned-center" style="border-radius:0px;border-bottom-style:none;border-bottom-width:0px;margin-top:0;margin-bottom:0;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px"><!-- wp:column {"verticalAlignment":"center","width":"100%","style":{"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"},"blockGap":"24px"}},"layout":{"type":"default"}} -->
@@ -36,6 +36,12 @@ return array(
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 <!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>' . esc_html__( 'No results found. Try a different search term.', 'blogfy' ) . '</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
 
 <!-- wp:query-pagination {"paginationArrow":"chevron","fontFamily":"Inter","layout":{"type":"flex","justifyContent":"center","orientation":"horizontal"}} -->
 <!-- wp:query-pagination-previous /-->

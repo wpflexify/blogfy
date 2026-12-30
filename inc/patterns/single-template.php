@@ -110,7 +110,7 @@ return array(
 <!-- wp:group {"className":"is-style-default","style":{"spacing":{"blockGap":{"top":"20px","left":"20px"},"margin":{"top":"0px"}}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group is-style-default" style="margin-top:0px">
 <!-- wp:image {"width":"135px","height":"135px","scale":"cover","sizeSlug":"full","align":"center","className":"is-style-default","style":{"border":{"radius":"50%","width":"0px","style":"none"},"layout":{"selfStretch":"fit","flexSize":null}}} -->
-<figure class="wp-block-image aligncenter size-full is-resized has-custom-border is-style-default"><img src="http://fse-themes.local/wp-content/themes/blogfy/assets/images/authorblog.png" alt="" style="border-style:none;border-width:0px;border-radius:50%;object-fit:cover;width:135px;height:135px"/></figure>
+<figure class="wp-block-image aligncenter size-full is-resized has-custom-border is-style-default"><img src="' . esc_url( get_theme_file_uri( 'assets/images/authorblog.png' ) ) . '" alt="" style="border-style:none;border-width:0px;border-radius:50%;object-fit:cover;width:135px;height:135px"/></figure>
 <!-- /wp:image -->
 <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center","fontSize":"24px","fontStyle":"normal","fontWeight":"600","lineHeight":"1.6","letterSpacing":"-0.05em"},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"textColor":"blogfy-text","fontFamily":"Geist"} -->
 <h4 class="wp-block-heading has-text-align-center has-blogfy-text-color has-text-color has-link-color has-geist-font-family" style="font-size:24px;font-style:normal;font-weight:600;letter-spacing:-0.05em;line-height:1.6">Jean Moreau</h4>
@@ -139,7 +139,7 @@ return array(
 <!-- /wp:heading -->
 </div>
 <!-- /wp:group -->
-<!-- wp:query {"queryId":33,"query":{"perPage":4,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+<!-- wp:query {"queryId":37,"query":{"perPage":4,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
 <div class="wp-block-query">
 <!-- wp:post-template {"style":{"spacing":{"blockGap":"15px"},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"textColor":"blogfy-text"} -->
 <!-- wp:columns {"isStackedOnMobile":false,"style":{"spacing":{"blockGap":{"left":"16px"},"padding":{"bottom":"0rem"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"width":"0px","style":"none"}},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"textColor":"blogfy-text"} -->
