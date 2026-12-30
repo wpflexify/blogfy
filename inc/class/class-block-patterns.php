@@ -4,7 +4,7 @@
  *
  * @author Anantsites
  * @package blogfy
- * @since 0.0.1
+ * @since 1.0.0
  */
 
 namespace Blogfy;
@@ -52,8 +52,7 @@ class Block_Patterns {
 			'template-404',
 			'featured-section',
 			'you-missed',
-			'list-layout-with-sidebar',
-			'ticker',
+			'post-grid-with-sidebar',
 			'recent-post',
 			'hero',
 			'header',

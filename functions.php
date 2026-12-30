@@ -5,13 +5,13 @@
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  *
  * @package lesson-one
- * @since 0.0.1
+ * @since 1.0.0
  */
 
 /**
  * Enqueue the style.css file.
  * 
- * @since 0.0.1
+ * @since 1.0.0
  */
 defined( 'BLOGFY_VERSION' ) || define( 'BLOGFY_VERSION', '1.3' );
 defined( 'BLOGFY_DIR' ) || define( 'BLOGFY_DIR', trailingslashit( get_template_directory() ) );

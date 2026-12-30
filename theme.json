@@ -16,7 +16,7 @@
 				},
 				{
 					"slug": "blogfy-white-primary",
-					"color": "#FFF",
+					"color": "#ffffff",
 					"name": "White"
 				},
 				{
@@ -41,7 +41,7 @@
 				},
 				{
 					"slug": "blogfy-dark-background-two",
-					"color": "#000",
+					"color": "#000000",
 					"name": "Dark Background Two"
 				}
 			]
@@ -64,21 +64,6 @@
 					"fontFamily": "'Geist'",
 					"name": "Geist",
 					"slug": "Geist"
-				},
-				{
-					"fontFamily": "'Plus Jakarta Sans'",
-					"name": "Plus Jakarta Sans",
-					"slug": "primary"
-				},
-				{
-					"fontFamily": "'Be Vietnam Pro'",
-					"name": "Be Vietnam Pro",
-					"slug": "Bevietnampro"
-				},
-				{
-					"fontFamily": "'Lexend Deca'",
-					"name": "Lexend Deca",
-					"slug": "Text"
 				},
 				{
 					"fontFamily": "'Poppins'",
@@ -172,6 +157,12 @@
 		"color": {
 			"background": "#ffffff",
 			"text": "#575757"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--inter)",
+			"fontWeight": "400", 
+			"letterSpacing": "-0.04em",
+			"lineHeight": 1.6
 		},
 		"blocks": {}
 	}

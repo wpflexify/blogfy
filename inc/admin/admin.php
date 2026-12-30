@@ -95,8 +95,6 @@ class Admin {
             array( 'type' => 'pro' , 'name' => 'Advance Post Slider', 'demo' => '#' ),
 
             array( 'type' => 'pro' , 'name' => 'Advance Navigation Menu', 'demo' => '#' ),
-
-            array( 'type' => 'pro' , 'name' => 'Advance News Ticker', 'demo' => '#' ),
             
             array( 'type' => 'pro' , 'name' => 'Advance Advanced Paragraph', 'demo' => '#' ),
             

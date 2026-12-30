@@ -4,7 +4,7 @@
  *
  * @author Anantsites
  * @package blogfy
- * @since 0.0.1
+ * @since 1.0.0
  */
 
 namespace Blogfy;
@@ -55,7 +55,6 @@ class Init {
 	private function load_hooks() {
 		// actions.
 		add_action( 'init', array( $this, 'register_block_patterns' ), 9 );
-		add_action( 'init', array( $this, 'register_block_styles' ), 9 );
 		add_action( 'init', array( $this, 'add_theme_templates' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
 		add_action( 'admin_init', array( $this, 'load_editor_styles' ) );
@@ -85,21 +84,11 @@ class Init {
 		new Block_Patterns();
 	}
 
-	/**
-	 * Register Block Style.
-	 */
-	public function register_block_styles() {
-		new Block_Styles();
-	}
-
 		/**
 	 * Load Font Styles
 	 */
 	public function load_font_styles() {
 		$font_families = array(
-			'Plus+Jakarta+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900',
-			'Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900',
-			'Lexend Deca:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900',
 			'Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900',
 			'Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900',
 			'Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900',

@@ -19,7 +19,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * This will change the user-agent user to make the request.
 		 *
 		 * @access protected
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @var string
 		 */
 		protected $font_format = 'woff2';
@@ -175,7 +175,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * Get styles with fonts downloaded locally.
 		 *
 		 * @access public
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @return string
 		 */
 		public function get_styles() {
@@ -240,7 +240,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * Get remote file contents.
 		 *
 		 * @access public
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @return string Returns the remote URL contents.
 		 */
 		public function get_remote_url_contents() {
@@ -276,7 +276,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * Download files mentioned in our CSS locally.
 		 *
 		 * @access public
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @return array Returns an array of remote URLs and their local counterparts.
 		 */
 		public function get_local_files_from_css() {
@@ -370,7 +370,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * Get font files from the CSS.
 		 *
 		 * @access public
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @return array Returns an array of font-families and the font-files used.
 		 */
 		public function get_remote_files_from_css() {
@@ -504,7 +504,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * Set the font-format to be used.
 		 *
 		 * @access public
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @param string $format The format to be used. Use "woff" or "woff2".
 		 * @return void
 		 */
@@ -617,7 +617,7 @@ if ( ! class_exists( 'WPTT_WebFont_Loader' ) ) {
 		 * Get the filesystem.
 		 *
 		 * @access protected
-		 * @since 0.0.1
+		 * @since 1.0.0
 		 * @return \WP_Filesystem_Base
 		 */
 		protected function get_filesystem() {
@@ -664,7 +664,7 @@ if ( ! function_exists( 'wptt_get_webfont_styles' ) ) {
 	 * replace references to remote URLs with locally-downloaded assets,
 	 * and finally return the resulting CSS.
 	 *
-	 * @since 0.0.1
+	 * @since 1.0.0
 	 *
 	 * @param string $url    The URL of the remote webfont.
 	 * @param string $format The font-format. If you need to support IE, change this to "woff".

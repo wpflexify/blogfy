@@ -4,7 +4,7 @@
  *
  * @author Anantsites
  * @package blogfy
- * @since 0.0.1
+ * @since 1.0.0
  */
 
 spl_autoload_register(
