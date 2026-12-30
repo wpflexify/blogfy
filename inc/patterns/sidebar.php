@@ -2,7 +2,6 @@
 /**
  * Sidebar.
  */
-$image_url = get_template_directory_uri() . '/assets/images/authorblog.png';
 
 return array(
 	'title'      => __( 'Sidebar', 'blogfy' ),
@@ -12,7 +11,7 @@ return array(
 <div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Author"},"className":"is-style-default","style":{"spacing":{"padding":{"top":"28px","bottom":"28px","left":"28px","right":"28px"}},"border":{"radius":{"topLeft":"16px","topRight":"16px","bottomLeft":"16px","bottomRight":"16px"}},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"backgroundColor":"blogfy-background","textColor":"blogfy-text","layout":{"type":"constrained"}} -->
 <div class="wp-block-group is-style-default has-blogfy-text-color has-blogfy-background-background-color has-text-color has-background has-link-color" style="border-top-left-radius:16px;border-top-right-radius:16px;border-bottom-left-radius:16px;border-bottom-right-radius:16px;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:group {"className":"is-style-default","style":{"spacing":{"blockGap":{"top":"20px","left":"20px"},"margin":{"top":"0px"}}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group is-style-default" style="margin-top:0px"><!-- wp:image {"width":"135px","height":"135px","scale":"cover","sizeSlug":"full","align":"center","className":"is-style-default","style":{"border":{"radius":"50%","width":"0px","style":"none"},"layout":{"selfStretch":"fit","flexSize":null}}} -->
-<figure class="wp-block-image aligncenter size-full is-resized has-custom-border is-style-default"><img src="http://fse-themes.local/wp-content/themes/blogfy/assets/images/authorblog.png" alt="" style="border-style:none;border-width:0px;border-radius:50%;object-fit:cover;width:135px;height:135px"/></figure>
+<figure class="wp-block-image aligncenter size-full is-resized has-custom-border is-style-default"><img src="' . esc_url( get_theme_file_uri( 'assets/images/authorblog.png' ) ) . '" alt="" style="border-style:none;border-width:0px;border-radius:50%;object-fit:cover;width:135px;height:135px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4,"style":{"typography":{"textAlign":"center","fontSize":"24px","fontStyle":"normal","fontWeight":"600","lineHeight":"1.6","letterSpacing":"-0.05em"},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}}},"textColor":"blogfy-text","fontFamily":"Geist"} -->

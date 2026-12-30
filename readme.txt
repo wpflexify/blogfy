@@ -12,7 +12,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Blogfy is a fast, clean, modern-looking Best Responsive Full Site Editing blog theme. The theme allows you to customize every part of your website. Blogfy is suitable for dynamic blog, publishers, blogs, editors, personal blogs,  publishing or review site and any creative website. Blogfy is SEO friendly.
 
-Blogfy is a free theme by WPFlexify. Flexify Blocks adds responsive layouts and dynamic post content. Flexify Blocks Pro is an optional paid plugin extension with Image Hotspot, Mega Menu, and Advanced Marquee. Templora adds a library of pages and patterns to the block editor.
+Blogfy is a free theme by WPFlexify. Flexify Blocks adds responsive layouts and dynamic post content. Flexify Blocks Pro is an optional paid plugin extension with Advanced Grid, Stacked Cards, Mega Menu, Image Hotspot, and Advanced Marquee. Templora adds a library of pages and patterns to the block editor.
 
 == Installation ==
 
@@ -35,19 +35,11 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
 
-This theme bundles the following third-party resources:
+== Theme images ==
 
-== Image ==
+The theme previews show Blogfy with sample content. The Blogfy mark, camera avatar and editorial photographs were generated with OpenAI ImageGen. The sample posts and their featured images are separate from the theme package.
 
-License: CC0 Public Domain
-* https://stocksnap.io/photo/business-woman-FPQIEQBMPA
-* https://stocksnap.io/photo/fashion-woman-1CXI0CSPE5
-* https://stocksnap.io/photo/guy-man-ZHC95L56RT
-* https://pxhere.com/en/photo/845241
-* https://pxhere.com/en/photo/767329
-* https://stocksnap.io/photo/man-kettlebell-RANNCGTVFH
-* https://stocksnap.io/photo/beanie-scarf-M2U9VL0ZWG
-* https://stocksnap.io/photo/beautiful-beauty-OGBFDCHPEZ
+Flexify Blocks logo (assets/images/flexify-logo.svg) by WpFlexify, from Flexify Blocks, GPLv3. https://wordpress.org/plugins/flexify-blocks/
 
 == Changelog ==
 = Version 1.0

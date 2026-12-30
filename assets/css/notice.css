@@ -73,7 +73,6 @@
     box-shadow: none;
 }
 
-/* The bundled sample blog starts below the old site masthead. */
 :is(.blogfy-admin, .blogfy-notice) .blogfy-preview {
     overflow: hidden;
     border-radius: 16px;
@@ -82,8 +81,6 @@
 :is(.blogfy-admin, .blogfy-notice) .blogfy-preview img {
     display: block;
     width: 100%;
-    margin-top: -6%;
-    filter: saturate(.65);
 }
 
 .blogfy-notice {
