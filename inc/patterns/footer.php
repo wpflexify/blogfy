@@ -44,7 +44,7 @@ return array(
 
 <!-- wp:terms-query {"termQuery":{"perPage":5,"taxonomy":"category","order":"asc","orderBy":"name","include":[],"hideEmpty":false,"showNested":false,"inherit":false},"layout":{"type":"default"},"style":{"spacing":{"margin":{"right":"0px","left":"0px","top":"0px","bottom":"0px"},"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}}} -->
 <div style="margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px" class="wp-block-terms-query"><!-- wp:term-template {"style":{"spacing":{"blockGap":"8px","padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"},"margin":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}},"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"}}},"typography":{"fontStyle":"normal","fontWeight":"400","lineHeight":"1.65","letterSpacing":"-0.04em"}},"textColor":"blogfy-text","fontSize":"tiny","fontFamily":"Inter"} -->
-<!-- wp:term-name {"style":{"spacing":{"margin":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}}} /-->
+<!-- wp:term-name {"isLink":true,"className":"text-decoration-none","style":{"spacing":{"margin":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}}} /-->
 <!-- /wp:term-template --></div>
 <!-- /wp:terms-query --></div>
 <!-- /wp:column -->
@@ -75,8 +75,8 @@ return array(
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"right":"var:preset|spacing|50","left":"var:preset|spacing|50","top":"24px","bottom":"24px"}},"border":{"top":{"color":"#ffffff1a","width":"1px"},"right":[],"bottom":[],"left":[]}},"backgroundColor":"background-alt","layout":{"type":"constrained","contentSize":""}} -->
-<div class="wp-block-group has-background-alt-background-color has-background" style="border-top-color:#ffffff1a;border-top-width:1px;margin-top:0;margin-bottom:0;padding-top:24px;padding-right:var(--wp--preset--spacing--50);padding-bottom:24px;padding-left:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0px"}},"border":{"top":{"width":"0px","style":"none"},"right":[],"bottom":[],"left":[]}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
+<!-- wp:group {"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"right":"var:preset|spacing|50","left":"var:preset|spacing|50","top":"30px","bottom":"0px"}},"border":{"top":{"color":"#ffffff1a","width":"1px"},"right":[],"bottom":[],"left":[]}},"backgroundColor":"background-alt","layout":{"type":"constrained","contentSize":""}} -->
+<div class="wp-block-group has-background-alt-background-color has-background" style="border-top-color:#ffffff1a;border-top-width:1px;margin-top:0;margin-bottom:0;padding-top:30px;padding-right:var(--wp--preset--spacing--50);padding-bottom:0px;padding-left:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0px"}},"border":{"top":{"width":"0px","style":"none"},"right":[],"bottom":[],"left":[]}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
 <div class="wp-block-group" style="border-top-style:none;border-top-width:0px;padding-top:0px"><!-- wp:paragraph {"className":"has-primary-font-family","style":{"elements":{"link":{"color":{"text":"var:preset|color|blogfy-text"},":hover":{"color":{"text":"var:preset|color|blogfy-text"}}}},"typography":{"textAlign":"center","fontStyle":"normal","fontWeight":"400","lineHeight":"1.65","letterSpacing":"-0.04em"}},"textColor":"blogfy-text","fontSize":"tiny","fontFamily":"Inter"} -->
 <p class="has-text-align-center has-primary-font-family has-blogfy-text-color has-text-color has-link-color has-inter-font-family has-tiny-font-size" style="font-style:normal;font-weight:400;letter-spacing:-0.04em;line-height:1.65">Copyright 2026 — Blogfy. All rights reserved.  <a href="#">Blogfy</a></p>
 <!-- /wp:paragraph --></div>
