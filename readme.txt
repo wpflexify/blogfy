@@ -12,6 +12,8 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Blogfy is a fast, clean, modern-looking Best Responsive Full Site Editing blog theme. The theme allows you to customize every part of your website. Blogfy is suitable for dynamic blog, publishers, blogs, editors, personal blogs,  publishing or review site and any creative website. Blogfy is SEO friendly.
 
+Blogfy is a free theme by WPFlexify. Flexify Blocks adds responsive layouts and dynamic post content. Flexify Blocks Pro is an optional paid plugin extension with Image Hotspot, Mega Menu, and Advanced Marquee. Templora adds a library of pages and patterns to the block editor.
+
 == Installation ==
 
 1. In your admin panel, go to Appearance -> Themes and click the 'Add New' button.

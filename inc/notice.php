@@ -1,241 +1,55 @@
-<?php 
-class Notice {
+<?php
+defined( 'ABSPATH' ) || exit;
 
-    public function __construct() {
-        add_action('admin_notices', array($this, 'custom_admin_notice'));
-        add_action('admin_enqueue_scripts', array($this, 'blogfy_admin_assests'), 999);
-        add_action('wp_ajax_install_plug', array($this, 'install_plug_ajax'));
-        add_action('wp_ajax_nopriv_install_plug', array($this, 'install_plug_ajax'));
-
-        add_action( 'wp_ajax_dismissed_notice', array($this, 'dismiss_notice_handler') );
-    }
-
-    public function custom_admin_notice() {
-
-        $screen = get_current_screen();
-          if ( !$this->is_plugin_installed('ananta-sites') || !is_plugin_active($this->retrive_plugin_install_path('ananta-sites')) ) {
-            if ( ! get_option('dismissed-blogfy-notice-option', FALSE ) ) { ?>
-                <div class="notice-wrap">
-                    <div class="blogfy-notice" data-notice="blogfy-notice-option">
-                        <button type="button" class="notice-dismiss"><span class="screen-reader-text"><?php esc_html_e('Dismiss this notice.','blogfy')?></span></button>                   
-                        <div class="blogfy-notice-inner">
-                            <div class="blogfy-content">
-                                <div class="blogfy-heading">
-                                    <h3 class="blogfy-title"> 
-                                        <?php esc_html_e( 'Welcome to ', 'blogfy' ); 
-                                        $current_theme = wp_get_theme();
-                                        echo esc_html( $current_theme->get( 'Name' ) );
-                                        ?>
-                                    </h3>
-                                </div>
-                                <div class="blogfy-details">
-                                    <p><?php esc_html_e( 'Thanks for choosing the Blogfy Block theme! With 40+ blocks, you can fully customize your site. Install the Anant Sites plugin to import demo content and launch your site quickly.', 'blogfy' ); ?></p>
-                                </div>
-                                <div class="blogfy-notice-btn">
-                                    <a class="btn notice-action url_ins" href="#">
-                                        <?php if(!$this->is_plugin_installed('ananta-sites')){
-                                            esc_html_e( 'Get Started with Anant Sites', 'blogfy' );
-                                        } elseif (!is_plugin_active($this->retrive_plugin_install_path('ananta-sites'))) {
-                                            esc_html_e( 'Activate Anant Sites', 'blogfy' );
-                                        } else {
-                                            esc_html_e( 'Import Demo', 'blogfy' );
-                                        }
-                                        ?>
-                                        <i class="dashicons dashicons-arrow-right-alt"></i>
-                                    </a>
-                                    <a class="btn notice-action" href="https://youtu.be/RkzAlQBy518" target="_blank">
-                                        <?php esc_html_e( 'Video Tutorial', 'blogfy' );?>
-                                        <span class="dashicons dashicons-video-alt3"></span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="blogfy-content-img">
-                                <?php 
-                                $image_url = get_theme_file_uri( '/assets/images/admin-image.png' );
-                                // Check if the file exists
-                                if ( file_exists( get_theme_file_path( '/assets/images/admin-image.png' ) ) ) { ?>
-                                    <img src="<?php echo esc_url( $image_url ); ?>" alt="Notice Image">
-                                <?php } else { ?>
-                                    <img src="<?php echo esc_url( BLOGFY_URI . 'assets/images/admin-image.png' ); ?>" alt="Notice Image">
-                                <?php } ?>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            <?php }            
-        } 
-    }
-    
-
-    public function blogfy_admin_assests() {
-        wp_enqueue_script('blogfy-ins-plug', get_template_directory_uri() . '/assets/js/init.js', array('jquery'), '', true);
-        wp_localize_script('blogfy-ins-plug',
-            'ins_plug_ajax_obj', 
-                array(
-                    'ajax_url' => admin_url('admin-ajax.php'),
-                    'nonce' => wp_create_nonce('nonce_check'),
-                    'import_url' => admin_url('admin.php?page=blogfy-admin&tab=welcome')
-                )
-            );
-        wp_enqueue_style( 'admin-notice-styles', get_template_directory_uri() . '/assets/css/notice.css', array(), '1.0.0' );
-        
-    }
-            
-    public function install_plug_ajax() {
-        // Verify nonce
-        if ( ! isset( $_POST['check_plug_install_nonce'] ) && ! wp_verify_nonce( sanitize_text_field( wp_unslash ( $_POST['check_plug_install_nonce'] ) ) , 'nonce_check' ) ) {
-            wp_send_json_error('Nonce verification failed');
-        }
-    
-        // Check user capabilities
-        if ( !current_user_can('edit_posts') ) {
-            wp_send_json_error('Insufficient permissions');
-        }
-        /* Get All Plugins Installed In Wordpress */
-        $all_wp_plugins = get_plugins();
-        $installed_plugins = [];
-        
-        $plugin_status = $this->blogfy_get_required_plugin_status('ananta-sites', $all_wp_plugins);     
-        if($plugin_status == 'not-installed'){
-            $this->install_plugin(['name' => 'Anant Sites', 'slug' => 'ananta-sites']);
-            $installed_plugins['installed'][] = 'ananta-sites';
-            $myplugin = $this->get_plugin_install_path('ananta-sites');
-            if($myplugin){
-                $installed_plugins['activated'][] = !is_null(activate_plugin( $myplugin, '', false, false )) ?: 'ananta-sites';
-            }
-        } else if($plugin_status == 'inactive'){
-            $myplugin = $this->get_plugin_install_path('ananta-sites');
-            if($myplugin){
-                $installed_plugins['activated'][] = !is_null(activate_plugin( $myplugin, '', false, false )) ?: 'ananta-sites';
-            }
-            
-        } else if($plugin_status == 'active') {
-            $installed_plugins['activated'][] = 'ananta-sites';
-        }
-    }
-    function dismiss_notice_handler() {
-        if ( isset( $_POST['type'] ) ) {
-            // Pick up the notice "type" - passed via jQuery (the "data-notice" attribute on the notice)
-            $type = sanitize_text_field( wp_unslash( $_POST['type'] ) );
-            // Store it in the options table
-            update_option( 'dismissed-' . $type, TRUE );
-        }
-    }
-
-    public function is_plugin_installed($plugin_slug) {
-        $all_plugins = get_plugins();
-        foreach ($all_plugins as $key => $wp_plugin) {
-            $folder_arr = explode("/", $key);
-            $folder = $folder_arr[0];
-            if ($folder == $plugin_slug) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    private function get_plugin_install_path($plugin_slug) {
-        $all_plugins = get_plugins();
-        foreach($all_plugins as $key => $wp_plugin) {
-            $folder_arr = explode("/", $key);
-            $folder = $folder_arr[0];
-            if($folder == $plugin_slug) {
-                return (string)$key;
-                break;
-            }
-        }
-        return false;
-    }
-    
-    /**
-     * Install Plugin
-     *
-     * @param array $plugin Required Plugin.
-     */
-         
-     public function install_plugin( $plugin = array() ) {
- 
-         if ( ! isset( $plugin['slug'] ) || empty( $plugin['slug'] ) ) {
-                 return esc_html__( 'Invalid plugin slug', 'blogfy' );
-         }
- 
-         include_once ABSPATH . 'wp-admin/includes/plugin.php';
-         include_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
-         include_once ABSPATH . 'wp-admin/includes/plugin-install.php';
- 
-         
- 
-         $api = plugins_api(
-                 'plugin_information',
-                 array(
-                     'slug'   => sanitize_key( wp_unslash( $plugin['slug'] ) ),
-                     'fields' => array(
-                         'sections' => false,
-                     ),
-                 )
-         );
- 
-         if ( is_wp_error( $api ) ) {
-                 $status['errorMessage'] = $api->get_error_message();
-                 return $status;
-         }
- 
-         $skin     = new WP_Ajax_Upgrader_Skin();
-         $upgrader = new Plugin_Upgrader( $skin );
-         $result   = $upgrader->install( $api->download_link );
- 
-         if ( is_wp_error( $result ) ) {
-                 return $result->get_error_message();
-         } elseif ( is_wp_error( $skin->result ) ) {
-                 return $skin->result->get_error_message();
-         } elseif ( $skin->get_errors()->has_errors() ) {
-                 return $skin->get_error_messages();
-         } elseif ( is_null( $result ) ) {
-                 global $wp_filesystem;
- 
-                 // Pass through the error from WP_Filesystem if one was raised.
-                 if ( $wp_filesystem instanceof WP_Filesystem_Base && is_wp_error( $wp_filesystem->errors ) && $wp_filesystem->errors->has_errors() ) {
-                         return esc_html( $wp_filesystem->errors->get_error_message() );
-                 }
- 
-                 return esc_html__( 'Unable to connect to the filesystem. Please confirm your credentials.', 'blogfy' );
-         }
- 
-         /* translators: %s plugin name. */
-         return sprintf( esc_html__( 'Successfully installed "%s" plugin!', 'blogfy' ), $api->name );
-     }
-
-    public function retrive_plugin_install_path($plugin_slug) {
-        include_once ABSPATH . 'wp-admin/includes/plugin.php';
-        $all_plugins = get_plugins();
-        foreach ($all_plugins as $key => $wp_plugin) {
-            $folder_arr = explode("/", $key);
-            $folder = $folder_arr[0];
-            if ($folder == $plugin_slug) {
-                return (string)$key;
-                break;
-            }
-        }
-        return false;
-    }
-
-    private function blogfy_get_required_plugin_status($plugin, $all_plugins) {
-        $response = 'not-installed';
-        foreach($all_plugins as $key => $wp_plugin) {
-            $folder_arr = explode("/", $key);
-            $folder = $folder_arr[0];
-            if($folder == $plugin) {
-                if(is_plugin_inactive( $key ) ) {
-                    $response = 'inactive';
-                } else {
-                    $response = 'active';
-                }
-                return $response;
-            }
-        }
-        return $response;
-            
+function blogfy_setup_styles( $hook ) {
+    if ( in_array( $hook, array( 'index.php', 'themes.php', 'toplevel_page_blogfy-admin' ), true ) ) {
+        wp_enqueue_style( 'blogfy-admin-base', BLOGFY_URI . 'assets/css/notice.css', array(), filemtime( BLOGFY_DIR . 'assets/css/notice.css' ) );
     }
 }
+add_action( 'admin_enqueue_scripts', 'blogfy_setup_styles' );
 
-$notice = new Notice();
+function blogfy_setup_notice() {
+    $screen = get_current_screen();
+    if ( ! $screen || ! in_array( $screen->id, array( 'dashboard', 'themes' ), true ) || ! current_user_can( 'manage_options' ) ) {
+        return;
+    }
+    if ( get_option( 'dismissed-blogfy-notice-option' ) || is_plugin_active( 'templora/templora.php' ) ) {
+        return;
+    }
+    ?>
+    <div class="blogfy-notice">
+        <form action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post">
+            <input type="hidden" name="action" value="blogfy_dismiss_notice">
+            <?php wp_nonce_field( 'blogfy_dismiss_notice' ); ?>
+            <button type="submit" class="notice-dismiss">
+                <span class="screen-reader-text"><?php esc_html_e( 'Dismiss this notice.', 'blogfy' ); ?></span>
+            </button>
+        </form>
+        <div class="blogfy-notice-inner">
+            <div class="blogfy-content">
+                <h2 class="blogfy-title"><?php esc_html_e( 'Welcome to Blogfy by WPFlexify', 'blogfy' ); ?></h2>
+                <p><?php esc_html_e( 'Start with a page or pattern from Templora, then customize your layout with Flexify Blocks Free.', 'blogfy' ); ?></p>
+                <div class="blogfy-notice-btn">
+                    <a class="btn" href="<?php echo esc_url( admin_url( 'admin.php?page=blogfy-admin' ) ); ?>"><?php esc_html_e( 'Set up Blogfy', 'blogfy' ); ?></a>
+                    <a class="btn" href="<?php echo esc_url( admin_url( 'admin.php?page=blogfy-admin&tab=starter-sites' ) ); ?>"><?php esc_html_e( 'Explore Templora', 'blogfy' ); ?></a>
+                </div>
+            </div>
+            <div class="blogfy-preview">
+                <img src="<?php echo esc_url( BLOGFY_URI . 'screenshot.jpg' ); ?>" alt="">
+            </div>
+        </div>
+    </div>
+    <?php
+}
+add_action( 'admin_notices', 'blogfy_setup_notice' );
+
+function blogfy_dismiss_notice() {
+    check_admin_referer( 'blogfy_dismiss_notice' );
+    if ( ! current_user_can( 'manage_options' ) ) {
+        wp_die( esc_html__( 'You cannot dismiss this notice.', 'blogfy' ) );
+    }
+    update_option( 'dismissed-blogfy-notice-option', true );
+    wp_safe_redirect( wp_get_referer() ?: admin_url() );
+    exit;
+}
+add_action( 'admin_post_blogfy_dismiss_notice', 'blogfy_dismiss_notice' );
