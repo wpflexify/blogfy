@@ -5,7 +5,7 @@
 .notice-wrap {
   margin: 35px 20px -10px 2px;
 }
-.bloggify-notice {
+.blogfy-notice {
   position: relative;
   background-color: #fff;
   border-radius: 20px;
@@ -18,16 +18,16 @@
   border-top-width: 1px;
   opacity: 1;
 }
-.bloggify-notice .bloggify-notice-inner {
+.blogfy-notice .blogfy-notice-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-.bloggify-notice .bloggify-content {
+.blogfy-notice .blogfy-content {
   flex: 1;
   max-width: 50%;
 }
-.bloggify-notice .bloggify-title {
+.blogfy-notice .blogfy-title {
   font-size: 35px;
   font-weight: 700;
   line-height: 1.3;
@@ -37,13 +37,13 @@
   font-family: "Poppins", sans-serif;
   margin-top: 0;
 }
-.bloggify-notice .bloggify-details p {
+.blogfy-notice .blogfy-details p {
   font-size: 16px;
   margin-bottom: 2rem;
   color: #777;
   font-family: "Poppins", sans-serif;
 }
-.bloggify-notice .bloggify-notice-btn .btn {
+.blogfy-notice .blogfy-notice-btn .btn {
   padding: 12px 20px;
   font-family: "Poppins", sans-serif;
   font-weight: 600;
@@ -58,34 +58,34 @@
   font-size: 15px;
   line-height: 1.3;
 }
-.bloggify-notice .bloggify-notice-btn .btn + .btn{
+.blogfy-notice .blogfy-notice-btn .btn + .btn{
   gap: 10px;
   background-color: #000000;
 }
-.bloggify-notice .bloggify-notice-btn .btn + .btn:hover{
+.blogfy-notice .blogfy-notice-btn .btn + .btn:hover{
   background-color: #7963FF;
 }
-.bloggify-notice .bloggify-notice-btn {
+.blogfy-notice .blogfy-notice-btn {
   display: flex;
   gap: 15px;
   flex-wrap: wrap;
   margin-top: 20px;
 }
-.bloggify-notice .bloggify-notice-btn .btn:hover {
+.blogfy-notice .blogfy-notice-btn .btn:hover {
   background-color: #000;
   color: #fff;
 }
-.bloggify-notice .bloggify-notice-btn .btn i {
+.blogfy-notice .blogfy-notice-btn .btn i {
   font-size: 16px;
   transform: translateX(-100%);
   transition: all 0.5s;
   opacity: 0;
 }
-.bloggify-notice .bloggify-notice-btn .btn:hover i {
+.blogfy-notice .blogfy-notice-btn .btn:hover i {
   transform: translateX(30%);
   opacity: 1;
 }
-.bloggify-notice .bloggify-notice-btn .btn .loading {
+.blogfy-notice .blogfy-notice-btn .btn .loading {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -93,22 +93,22 @@
   gap: 6px;
   height: 10px;
 }
-.bloggify-notice .bloggify-notice-btn .btn .loading span {
+.blogfy-notice .blogfy-notice-btn .btn .loading span {
   width: 3px;
   height: 25px;
   background: #fff;
   animation: scale 0.9s ease-in-out infinite;
 }
-.bloggify-notice .bloggify-notice-btn .btn .loading span:nth-child(2) {
+.blogfy-notice .blogfy-notice-btn .btn .loading span:nth-child(2) {
   animation-delay: -0.8s;
 }
-.bloggify-notice .bloggify-notice-btn .btn .loading span:nth-child(3) {
+.blogfy-notice .blogfy-notice-btn .btn .loading span:nth-child(3) {
   animation-delay: -0.7s;
 }
-.bloggify-notice .bloggify-notice-btn .btn .loading span:nth-child(4) {
+.blogfy-notice .blogfy-notice-btn .btn .loading span:nth-child(4) {
   animation-delay: -0.6s;
 }
-.bloggify-notice .bloggify-notice-btn .btn .loading span:nth-child(5) {
+.blogfy-notice .blogfy-notice-btn .btn .loading span:nth-child(5) {
   animation-delay: -0.5s;
 }
 @keyframes scale {
@@ -119,11 +119,11 @@
     transform: scaleY(1);
   }
 }
-.bloggify-notice .bloggify-content-img {
+.blogfy-notice .blogfy-content-img {
   max-width: 50%;
   width: 35%;
 }
-.bloggify-notice .bloggify-content-img img {
+.blogfy-notice .blogfy-content-img img {
   width: 100%;
   height: 100%;
   -o-object-fit: cover;
@@ -132,21 +132,21 @@
 }
 /* responsive */
 @media(max-width: 767px){
-  .bloggify-notice .bloggify-notice-inner{
+  .blogfy-notice .blogfy-notice-inner{
     flex-direction: column;
     gap: 30px;
   }
-  .bloggify-notice .bloggify-content,.bloggify-notice .bloggify-content-img{
+  .blogfy-notice .blogfy-content,.blogfy-notice .blogfy-content-img{
     width: 100%;
     max-width: 100%;
   }
-  .bloggify-notice .bloggify-title {
+  .blogfy-notice .blogfy-title {
     font-size: 30px;
  
   }
 }
 @media(max-width: 575px){
-  .bloggify-notice{
+  .blogfy-notice{
     padding: 25px;
   }
 }

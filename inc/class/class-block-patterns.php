@@ -3,11 +3,11 @@
  * Block Pattern Class
  *
  * @author Anantsites
- * @package bloggify
+ * @package blogfy
  * @since 0.0.1
  */
 
-namespace Bloggify;
+namespace Blogfy;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -18,7 +18,7 @@ use WP_Block_Pattern_Categories_Registry;
 /**
  * Block Pattern Class
  *
- * @package bloggify
+ * @package blogfy
  */
 class Block_Patterns {
 
@@ -35,8 +35,8 @@ class Block_Patterns {
 	 */
 	private function register_block_patterns() {
 		$block_pattern_categories = array(
-			'bloggify-basic' => array( 'label' => __( 'Bloggify Basic Patterns', 'bloggify' ) ),
-			'bloggify-page' => array( 'label' => __( 'Bloggify Pages', 'bloggify' ) ),
+			'blogfy-basic' => array( 'label' => __( 'Blogfy Basic Patterns', 'blogfy' ) ),
+			'blogfy-page' => array( 'label' => __( 'Blogfy Pages', 'blogfy' ) ),
 		);
 
 		$block_pattern_categories = apply_filters( 'fse_block_pattern_categories', $block_pattern_categories );
@@ -74,7 +74,7 @@ class Block_Patterns {
 				$pattern_file = get_theme_file_path( '/inc/patterns/' . $block_pattern . '.php' );
 
 				register_block_pattern(
-					'bloggify/' . $block_pattern,
+					'blogfy/' . $block_pattern,
 					require $pattern_file
 				);
 			}

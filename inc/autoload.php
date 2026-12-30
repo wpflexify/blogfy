@@ -3,14 +3,14 @@
  * Autoload function
  *
  * @author Anantsites
- * @package bloggify
+ * @package blogfy
  * @since 0.0.1
  */
 
 spl_autoload_register(
 	function( $className ) {
-		$prefix   = 'Bloggify';
-		$base_dir = BLOGGIFY_DIR . 'inc/class/';
+		$prefix   = 'Blogfy';
+		$base_dir = BLOGFY_DIR . 'inc/class/';
 		$length      = strlen( $prefix );
 
 		if ( strncmp( $prefix, $className, $length ) !== 0 ) {

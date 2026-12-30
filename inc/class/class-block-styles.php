@@ -3,11 +3,11 @@
  * Block Style Class
  *
  * @author Anantsites
- * @package bloggify
+ * @package blogfy
  * @since 0.0.1
  */
 
-namespace Bloggify;
+namespace Blogfy;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Init Class
  *
- * @package bloggify
+ * @package blogfy
  */
 class Block_Styles {
 	/**
@@ -35,7 +35,7 @@ class Block_Styles {
 			'core/group',
 			array(
 				'name'  => 'fseboxshadow',
-				'label' => __( 'Box Shadow', 'bloggify' ),
+				'label' => __( 'Box Shadow', 'blogfy' ),
 			)
 		);
 
@@ -43,7 +43,7 @@ class Block_Styles {
 			'core/group',
 			array(
 				'name'  => 'fseboxshadowhover',
-				'label' => __( 'Box Shadow on Hover', 'bloggify' ),
+				'label' => __( 'Box Shadow on Hover', 'blogfy' ),
 			)
 		);
 
@@ -51,7 +51,7 @@ class Block_Styles {
 			'core/group',
 			array(
 				'name'  => 'fseborderbottomhover',
-				'label' => __( 'Border Bottom on Hover', 'bloggify' ),
+				'label' => __( 'Border Bottom on Hover', 'blogfy' ),
 			)
 		);
 
@@ -59,7 +59,7 @@ class Block_Styles {
 			'core/social-links',
 			array(
 				'name'  => 'fseresponsiveicons',
-				'label' => __( 'Bloggify Design', 'bloggify' ),
+				'label' => __( 'Blogfy Design', 'blogfy' ),
 			)
 		);
 	}

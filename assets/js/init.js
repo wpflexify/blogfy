@@ -58,9 +58,9 @@ jQuery(document).ready(function($) {
         window.location.href = url;
       }
 
-      $( document ).on( 'click', '.bloggify-notice .notice-dismiss', function () {
+      $( document ).on( 'click', '.blogfy-notice .notice-dismiss', function () {
         var $this= $(this);
-        var type = $( this ).closest( '.bloggify-notice' ).data( 'notice' );
+        var type = $( this ).closest( '.blogfy-notice' ).data( 'notice' );
         // Make an AJAX call
         $.ajax( ajaxurl,
         {
@@ -70,7 +70,7 @@ jQuery(document).ready(function($) {
             type: type,
           },
           success: function(response) {
-            $this.closest('.bloggify-notice').remove();
+            $this.closest('.blogfy-notice').remove();
           },
         } );
       } );

@@ -4,13 +4,13 @@
 	font-family: "Poppins", sans-serif;
 	font-weight: 500;
 }
-.toplevel_page_bloggify-admin #wpcontent {
+.toplevel_page_blogfy-admin #wpcontent {
     padding-left: 0;
 }
 .page-content {
 	padding: 0px; 	
 }
-.toplevel_page_bloggify-admin .wp-menu-image img{
+.toplevel_page_blogfy-admin .wp-menu-image img{
 	height: 22px;
     width: 22px;
     padding-top: 6px !important;
@@ -201,7 +201,7 @@ h1,h2,h3,h4,h5,h6{
 .overflow-hidden {
     overflow: hidden;
 }
-.bloggify-admin-f-center {
+.blogfy-admin-f-center {
 	display: flex;
     align-items: center;
 }
@@ -304,10 +304,10 @@ h1,h2,h3,h4,h5,h6{
 	box-shadow: none;
 }
 
-.tabbed [type="radio"]:nth-of-type(1):checked ~ .bloggify-main-area .tab-content:nth-of-type(1),
-.tabbed [type="radio"]:nth-of-type(2):checked ~ .bloggify-main-area .tab-content:nth-of-type(2),
-.tabbed [type="radio"]:nth-of-type(3):checked ~ .bloggify-main-area .tab-content:nth-of-type(3),
-.tabbed [type="radio"]:nth-of-type(4):checked ~ .bloggify-main-area .tab-content:nth-of-type(4) {
+.tabbed [type="radio"]:nth-of-type(1):checked ~ .blogfy-main-area .tab-content:nth-of-type(1),
+.tabbed [type="radio"]:nth-of-type(2):checked ~ .blogfy-main-area .tab-content:nth-of-type(2),
+.tabbed [type="radio"]:nth-of-type(3):checked ~ .blogfy-main-area .tab-content:nth-of-type(3),
+.tabbed [type="radio"]:nth-of-type(4):checked ~ .blogfy-main-area .tab-content:nth-of-type(4) {
 	display: block;
 }
 /* extra */
@@ -352,7 +352,7 @@ h1,h2,h3,h4,h5,h6{
 	border-radius: 50%;
 	object-fit: cover;
 }
-/* .bloggify-main-area {
+/* .blogfy-main-area {
     max-width: 80rem;
     margin-left: auto;
     margin-right: auto;
@@ -432,19 +432,19 @@ h1,h2,h3,h4,h5,h6{
 	background-color: #7963FF;
 	color: #fff;
 }
-.bloggify-media{
+.blogfy-media{
 	width: 100%;
 }
-.bloggify-media img{
+.blogfy-media img{
 	width: 100%;
 	border-radius: 10px;
 }
-.bloggify-media iframe{
+.blogfy-media iframe{
 	height: 250px;
 	border-radius: 10px;
 	width: 100%;
 }
-.bloggify-item-icon {
+.blogfy-item-icon {
 	width: 45px;
     height: 45px;
     border-radius: 60px;
@@ -454,15 +454,15 @@ h1,h2,h3,h4,h5,h6{
     display: inline-block;
     flex-shrink: 0;
 }
-.bloggify-item-icon svg {
+.blogfy-item-icon svg {
 	width: 25px;
 	height: auto;
 	vertical-align: unset;
 }
-.bloggify-item-icon path {
+.blogfy-item-icon path {
 	stroke: #fff;
 }
-/* .bloggify-item-icon:not(:has(~ .bloggify-title)){
+/* .blogfy-item-icon:not(:has(~ .blogfy-title)){
 	margin-bottom: 15px;
 	line-height: 62px;
 } */
@@ -742,13 +742,13 @@ h1,h2,h3,h4,h5,h6{
     line-height: 0;
 }
 /* key feature box */
-.bloggify-key-features_content {
+.blogfy-key-features_content {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-column-gap: 1.5rem;
     grid-row-gap: 1.5rem;
 }
-.bloggify-key-feature-box {
+.blogfy-key-feature-box {
 	display: flex;
     align-items: center;
     justify-content: space-between;
@@ -764,37 +764,37 @@ h1,h2,h3,h4,h5,h6{
     box-shadow: none;
     border: none;
 }
-.bloggify-key-features-title-area {
+.blogfy-key-features-title-area {
     display: flex;
     align-items: baseline;
     gap: 10px;
 }
-.bloggify-key-features-free > .bloggify-key-feature-title {
+.blogfy-key-features-free > .blogfy-key-feature-title {
     margin-top: 0;
     margin-bottom: 30px;
     font-size: 25px;
     line-height: 1.3;
 }
-.bloggify-key-feature-premium > .bloggify-key-feature-title {
+.blogfy-key-feature-premium > .blogfy-key-feature-title {
     margin-top: 0;
     margin-bottom: 40px;
     font-size: 25px;
     line-height: 1.3;
 }
 
-.bloggify-key-features-title-area .bloggify-key-features-title {
+.blogfy-key-features-title-area .blogfy-key-features-title {
 	margin: 0;
     line-height: 1.3;
 	font-size: 15px;
     color: #000;
 }
-.bloggify-key-features-title-area .bloggify-key-features-title{
+.blogfy-key-features-title-area .blogfy-key-features-title{
 	color: #000;
 }
-.bloggify-key-features-btn-area .edit{
+.blogfy-key-features-btn-area .edit{
 	color: #7963FF;
 }
-.bloggify-pro-feature{
+.blogfy-pro-feature{
 	background: #ff3d00;
     color: #fff;
     display: inline-block;
@@ -804,13 +804,13 @@ h1,h2,h3,h4,h5,h6{
     top: -10px;
     font-size: 12px;
 }
-.bloggify-key-features-btn-area a i{
+.blogfy-key-features-btn-area a i{
 	font-size: 16px;
 }
-.bloggify-key-features-free {
+.blogfy-key-features-free {
 	margin-bottom: 30px;
 }
-.bloggify-key-features-free, .bloggify-key-feature-premium {
+.blogfy-key-features-free, .blogfy-key-feature-premium {
     padding: 30px;
     border-radius: 20px;
     background-color: #fff;
@@ -825,7 +825,7 @@ h1,h2,h3,h4,h5,h6{
 }
 
 /* bottom area */
-.bloggify-quick-link-box{
+.blogfy-quick-link-box{
 	background-color: #fff;
 	padding: 25px;
 	border-radius: 20px;
@@ -837,41 +837,41 @@ h1,h2,h3,h4,h5,h6{
     border-top-width: 1px;
 	box-shadow: rgba(0, 0, 0, 0.05) 3px 3px 15px 0px;
 }
-.bloggify-item-icon-title {
+.blogfy-item-icon-title {
 	display: inline-flex;
 	align-items: center;
     flex-direction: row-reverse;
 	margin-bottom: 15px;
     gap: 10px;
 }
-.bloggify-quick-links {
+.blogfy-quick-links {
 	display: flex;
     flex-direction: column;
     gap: 30px;
 }
-.bloggify-quick-link-box .bloggify-img img{
+.blogfy-quick-link-box .blogfy-img img{
     height: 45px;
     border-radius: 0%;
     margin-right: 8px;
     object-fit: cover;
 }
-.bloggify-quick-link-box .bloggify-img{
+.blogfy-quick-link-box .blogfy-img{
 	display: flex;
 	align-items: center;
 	margin-bottom: 25px;
 }
-.bloggify-quick-link-box .bloggify-img-heading{
+.blogfy-quick-link-box .blogfy-img-heading{
 	font-size: 1.5em;
 	margin: 0;
 }
-.bloggify-quick-link-box .bloggify-title{
+.blogfy-quick-link-box .blogfy-title{
 	margin-bottom: 10px;
 }
-.bloggify-quick-link-box .bloggify-paragraph{
+.blogfy-quick-link-box .blogfy-paragraph{
 	margin-top: 0;
 	font-size: 14px;
 }
-.bloggify-btn-link{
+.blogfy-btn-link{
 	text-decoration: none;
     display: inline-block;
     background: rgb(246 244 255);
@@ -880,22 +880,22 @@ h1,h2,h3,h4,h5,h6{
     border-radius: 0.375rem;
 	margin-top: 0.95rem;
 }
-.bloggify-btn-link:hover, .bloggify-btn-link:focus{
+.blogfy-btn-link:hover, .blogfy-btn-link:focus{
 	background-color: #7963FF;
 	color: #FFF;
 }
-.bloggify-btn-link[status="active"]{
+.blogfy-btn-link[status="active"]{
     background-color: #7963FF;
     color: #FFF;
     cursor: default;
 }
-.bloggify-sm-link{
+.blogfy-sm-link{
 	text-decoration: none;
     display: inline-block;
 	color: #7963FF;
 	margin-top: 0.25em;
 }
-.bloggify-sm-link:hover{
+.blogfy-sm-link:hover{
 	color: #7963FF;
 }
 /* Common use */
@@ -943,7 +943,7 @@ h1,h2,h3,h4,h5,h6{
     .column-4{
 	    grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .bloggify-quick-links{
+    .blogfy-quick-links{
         grid-column: span 3 / span 2;
     }
 }
@@ -952,13 +952,13 @@ h1,h2,h3,h4,h5,h6{
     .page-content .head-top-items{
         flex-wrap: wrap;
     }
-    .bloggify-main-area .item-content{
+    .blogfy-main-area .item-content{
         flex-direction: column;
     }
-    .bloggify-main-area .grid.column-4{
+    .blogfy-main-area .grid.column-4{
         grid-template-columns: auto;
     }
-    .bloggify-key-features_content{
+    .blogfy-key-features_content{
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }

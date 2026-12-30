@@ -10,37 +10,37 @@
 			"link": true,
 			"palette": [
 				{
-					"slug": "bloggify-primary",
+					"slug": "blogfy-primary",
 					"color": "#111111",
 					"name": "Primary"
 				},
 				{
-					"slug": "bloggify-white-primary",
+					"slug": "blogfy-white-primary",
 					"color": "#FFF",
 					"name": "White"
 				},
 				{
-					"slug": "bloggify-secondary",
+					"slug": "blogfy-secondary",
 					"color": "#575757",
 					"name": "Secondary"
 				},
 				{
-					"slug": "bloggify-text",
+					"slug": "blogfy-text",
 					"color": "#000000",
 					"name": "Text"
 				},
 				{
-					"slug": "bloggify-dark-text",
+					"slug": "blogfy-dark-text",
 					"color": "#333333",
 					"name": "Dark Text"
 				},
 				{
-					"slug": "bloggify-background",
+					"slug": "blogfy-background",
 					"color": "#f6f6f6",
 					"name": "Background"
 				},
 				{
-					"slug": "bloggify-dark-background-two",
+					"slug": "blogfy-dark-background-two",
 					"color": "#000",
 					"name": "Dark Background Two"
 				}

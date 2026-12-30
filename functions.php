@@ -13,13 +13,13 @@
  * 
  * @since 0.0.1
  */
-defined( 'BLOGGIFY_VERSION' ) || define( 'BLOGGIFY_VERSION', '1.3' );
-defined( 'BLOGGIFY_DIR' ) || define( 'BLOGGIFY_DIR', trailingslashit( get_template_directory() ) );
-defined( 'BLOGGIFY_URI' ) || define( 'BLOGGIFY_URI', trailingslashit( get_template_directory_uri() ) );
+defined( 'BLOGFY_VERSION' ) || define( 'BLOGFY_VERSION', '1.3' );
+defined( 'BLOGFY_DIR' ) || define( 'BLOGFY_DIR', trailingslashit( get_template_directory() ) );
+defined( 'BLOGFY_URI' ) || define( 'BLOGFY_URI', trailingslashit( get_template_directory_uri() ) );
 
 require get_parent_theme_file_path( 'inc/autoload.php' );
 require get_parent_theme_file_path( 'inc/wptt-webfont-loader.php' );
 require get_parent_theme_file_path( 'inc/notice.php' );
 require get_parent_theme_file_path( 'inc/admin/admin.php' );
 
-Bloggify\Init::instance();
+Blogfy\Init::instance();

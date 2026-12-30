@@ -1,6 +1,6 @@
 jQuery(document).ready(function($) {
 
-  $('.bloggify-btn-link, .ins-ant-site').on('click', function(e) {
+  $('.blogfy-btn-link, .ins-ant-site').on('click', function(e) {
       e.preventDefault();
       $this = $(this);
       var plugin = $this.attr('plug');

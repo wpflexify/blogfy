@@ -3,22 +3,22 @@
  * Init Configuration
  *
  * @author Anantsites
- * @package bloggify
+ * @package blogfy
  * @since 0.0.1
  */
 
-namespace Bloggify;
+namespace Blogfy;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-use Bloggify\Block_Patterns;
-use Bloggify\Block_Styles;
+use Blogfy\Block_Patterns;
+use Blogfy\Block_Styles;
 /**
  * Init Class
  *
- * @package bloggify
+ * @package blogfy
  */
 class Init {
 
@@ -72,9 +72,9 @@ class Init {
 	 * Enqueue scripts and styles.
 	 */
 	public function enqueue_scripts() {
-		wp_enqueue_style( 'bloggify-style', get_stylesheet_uri(), array(), BLOGGIFY_VERSION );
-		wp_add_inline_style( 'bloggify-style', $this->load_font_styles() );
-		wp_enqueue_style( 'bloggify-editor-style', BLOGGIFY_URI . 'assets/css/editor.css', array(), BLOGGIFY_VERSION );
+		wp_enqueue_style( 'blogfy-style', get_stylesheet_uri(), array(), BLOGFY_VERSION );
+		wp_add_inline_style( 'blogfy-style', $this->load_font_styles() );
+		wp_enqueue_style( 'blogfy-editor-style', BLOGFY_URI . 'assets/css/editor.css', array(), BLOGFY_VERSION );
 	}
 
 

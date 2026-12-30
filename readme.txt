@@ -1,27 +1,27 @@
-﻿=== Bloggify ===
-Contributors: anantsites
+﻿=== Blogfy ===
+Contributors: wpflexify
 Requires at least: 6.7
-Tested up to: 6.8
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8
-Version: 1.8
+Stable tag: 1.0
+Version: 1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 == Description ==
 
-Bloggify is a fast, clean, modern-looking Best Responsive Full Site Editing blog theme. The theme allows you to customize every part of your website. Bloggify is suitable for dynamic blog, publishers, blogs, editors, personal blogs,  publishing or review site and any creative website. Bloggify is SEO friendly.
+Blogfy is a fast, clean, modern-looking Best Responsive Full Site Editing blog theme. The theme allows you to customize every part of your website. Blogfy is suitable for dynamic blog, publishers, blogs, editors, personal blogs,  publishing or review site and any creative website. Blogfy is SEO friendly.
 
 == Installation ==
 
 1. In your admin panel, go to Appearance -> Themes and click the 'Add New' button.
-2. Type in Bloggify in the search form and press the 'Enter' key on your keyboard.
+2. Type in Blogfy in the search form and press the 'Enter' key on your keyboard.
 3. Click on the 'Activate' button to use your new theme right away.
 
 == Copyright ==
 
-Bloggify WordPress Theme, Copyright (c) 2025, Anantsites
-Bloggify is distributed under the terms of the GNU GPLs
+Blogfy WordPress Theme, Copyright (c) 2025, Anantsites
+Blogfy is distributed under the terms of the GNU GPLs
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -50,28 +50,3 @@ License: CC0 Public Domain
 == Changelog ==
 = Version 1.0
 * Initial release.
-
-= Version 1.1
-* Added Theme URI.
-* Added Notice.
-
-= Version 1.2
-* Fixed Admin & Notice.
-
-= Version 1.3
-* Fixed Scaping Issues.
-
-= Version 1.4
-* Update Screenshot
-
-= Version 1.5
-* Fixed Notice
-
-= Version 1.6
-* Fixed Admin
-
-= Version 1.7
-* Fixed Admin
-
-= Version 1.8
-* Fixed Admin
